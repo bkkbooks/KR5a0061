@@ -1,0 +1,11 @@
+canonical_identifier: bkk:krp/KR5a0061/YP-C/v1/markers/1
+seq: 1
+markers:
+  front: []
+  body:
+  - {type: line-break, offset: 0, content: '', id: KR5a0061_YP-C_001-front01}
+  - {type: 'kr:newline', offset: 1, content: '
+
+      ', id: KR5a0061_YP-C_001-bkkkrnewl1}
+  back: []
+hash: sha256:303c43acb6b05678f3e26d40cf2563b856cc0d6969113cb1cc1bb73ea9055e4d

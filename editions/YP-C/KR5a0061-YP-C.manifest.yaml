@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR5a0061/YP-C/v1
+canonical_location: https://kanripo.org/bkk/KR5a0061/YP-C/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上洞真賢門經
+  date: '2015-08-28 23:35:29.708305'
+  source:
+    repository: kanripo
+    path: KR5a0061
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: YP-C
+    label: 【原版道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0061_000-YP-C.yaml, hash: 'sha256:4164848b573cf29ae63800102d1e873e791c19594c0de9d536253f4ae1999673'}
+  - {seq: 1, filename: KR5a0061_001-YP-C.yaml, hash: 'sha256:6a7d1fc6b76596e35ee5d51090f28625bc777db6801f2e0d37e1ae3ab2b105c9'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0061_000-YP-C.markers.yaml, hash: 'sha256:cbd870f7bd940ae0586c8705a4f69e9a9778d6c7bc67270cf64f95708d7e5b64'}
+  - {seq: 1, role: markers, filename: assets/KR5a0061_001-YP-C.markers.yaml, hash: 'sha256:303c43acb6b05678f3e26d40cf2563b856cc0d6969113cb1cc1bb73ea9055e4d'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0061_YP-C_06weiji-03-0001a
+    span:
+    - body
+    - 0
+    - 7996
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:5419c64fbcd6ffe6fafdfc7215d4cd44569ecbc8a04586e9c0a47e544b77ca26

@@ -1,0 +1,23 @@
+canonical_identifier: bkk:krp/KR5a0061/CK-KZ/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 行
+  hash: sha256:4cc7b00050cb1c211acf0c51c02e8de829712f8a1b19d2a5a37cfb874a200024
+metadata:
+  title: 太上洞真賢門經
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+  date: '2015-08-28 23:35:29.708305'
+  source:
+    repository: kanripo
+    path: KR5a0061/KR5a0061_001.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+hash: sha256:fb146a210de5c56319ef76fef92d6c5f029a30a804264f169aaa2c310e5a8ae6

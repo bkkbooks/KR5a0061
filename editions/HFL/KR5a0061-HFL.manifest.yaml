@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR5a0061/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5a0061/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上洞真賢門經
+  date: '2015-08-28 23:35:29.708305'
+  source:
+    repository: kanripo
+    path: KR5a0061
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0061_000-HFL.yaml, hash: 'sha256:9ad730b9a5c021d5ca2c855e716c4d6d0900d2763850e65562a3a2acd9d939d5'}
+  - {seq: 1, filename: KR5a0061_001-HFL.yaml, hash: 'sha256:76e5f630020306ac3c2dfcc2f9a4164c65e9b6727ca10b4a24c434d89d40f5e6'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0061_000-HFL.markers.yaml, hash: 'sha256:16b330be83d005f41dde9cb3f902e9c0dc99f95a52783f7df7839f32604f28fb'}
+  - {seq: 1, role: markers, filename: assets/KR5a0061_001-HFL.markers.yaml, hash: 'sha256:fcaa57d81630b9241e4e95445dd7fec48a7deb2eff63833c327c80d368b6a5a2'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0061_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 8003
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5a0061_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 676
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:b874d883b4351b1c7170078c9b4ffba4ccb49e19bf679a11b760be37c412e49f
